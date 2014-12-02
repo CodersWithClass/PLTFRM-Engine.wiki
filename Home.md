@@ -1,0 +1,20 @@
+Welcome to the PLTFRM-Engine wiki!
+
+
+PLTFRM is a Python-based physics engine specifically geared towards platforming games. It is currently in early Alpha development and is expected to be completed in January 2015. It will include the ability to import custom levels, character and object sprites, music, and sound effects from a single file. A modified version of PLTFRM will be used in _Flippy the Penguin_.
+
+Currently, PLTFRM supports these features:
+* **Realistic physics**, including accurate free-fall mechanics, friction, and acceleration
+* **Smooth camera panning** that tracks the player
+* **Player state machine** to quickly and easily assign different sprites and sound effects to various actions performed by the player
+* **Animated player sprites** made from a sprite sheet, and assigned to different states through a "sprite palette"
+
+The following features are planned for the near future:
+* **Importing of level files** through a common file type/data structure
+* **Background(s)** imported through the level file that will scroll with a parallax effect
+* **New level objects** with different physical characteristics
+
+The following features are tentative or planned for the far future:
+* **Level editor** that gives an intuitive, graphical interface to creating game levels
+* **Streamlining of the level file data structure** to allow combining the physical properties of multiple objects
+* **Creating custom game objects**, which will undoubtedly come with the completion of the above item
