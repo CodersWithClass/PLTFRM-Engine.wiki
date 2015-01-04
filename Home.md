@@ -12,7 +12,7 @@ Currently, PLTFRM supports these features:
 The following features are planned for the near future:
 * **Importing of level files** through a common file type/data structure
 * **Background(s)** imported through the level file that will scroll with a parallax effect
-* **New level objects** with different physical characteristics
+* **User-created level objects** that can have customizable physical properties and effects on the player
 
 The following features are tentative or planned for the far future:
 * **Level editor** that gives an intuitive, graphical interface to creating game levels
